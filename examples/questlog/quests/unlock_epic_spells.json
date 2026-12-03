@@ -1,0 +1,17 @@
+{
+  "title": "El poder épico",
+  "description": "Derrota 10 Wither Skeletons para dominar la magia épica.",
+  "icon": "irons_spellbooks:epic_ink",
+  "objectives": [
+    { "type": "questlog:entity_kill", "entity": "minecraft:wither_skeleton", "required_amount": 10 }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:command",
+      "command": "/spellrarity grant @s epic",
+      "permission_level": 2,
+      "auto_claim": true,
+      "name": "Desbloquea hechizos Épicos"
+    }
+  ]
+}

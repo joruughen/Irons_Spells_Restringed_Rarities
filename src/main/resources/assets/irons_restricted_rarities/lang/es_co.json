@@ -1,0 +1,12 @@
+{
+  "message.irons_restricted_rarities.denied": "Aún no has desbloqueado los hechizos de rareza %s",
+  "message.irons_restricted_rarities.personal_changed": "Tu desbloqueo de rareza de hechizos ahora es: %s",
+  "command.irons_restricted_rarities.unknown_rarity": "Rareza desconocida: %s",
+  "command.irons_restricted_rarities.check_failed": "%s no puede usar esa rareza",
+  "command.irons_restricted_rarities.check_passed": "%s puede usar hechizos %s",
+  "command.irons_restricted_rarities.granted": "Rareza otorgada a %s de %s jugador(es)",
+  "command.irons_restricted_rarities.revoked": "Rareza revocada a %s de %s jugador(es)",
+  "command.irons_restricted_rarities.set": "Rareza actualizada para %s de %s jugador(es)",
+  "command.irons_restricted_rarities.info": "%s — efectiva: %s | personal: %s | lista de config: %s | global: %s | restricción activa: %s",
+  "command.irons_restricted_rarities.none": "ninguna"
+}

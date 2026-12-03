@@ -1,0 +1,12 @@
+{
+  "message.irons_restricted_rarities.denied": "You have not unlocked %s spells yet",
+  "message.irons_restricted_rarities.personal_changed": "Your spell rarity unlock is now: %s",
+  "command.irons_restricted_rarities.unknown_rarity": "Unknown rarity: %s",
+  "command.irons_restricted_rarities.check_failed": "%s cannot use that rarity",
+  "command.irons_restricted_rarities.check_passed": "%s can use %s spells",
+  "command.irons_restricted_rarities.granted": "Granted rarity to %s of %s player(s)",
+  "command.irons_restricted_rarities.revoked": "Revoked rarity from %s of %s player(s)",
+  "command.irons_restricted_rarities.set": "Updated rarity for %s of %s player(s)",
+  "command.irons_restricted_rarities.info": "%s — effective: %s | personal: %s | config list: %s | global: %s | restriction enabled: %s",
+  "command.irons_restricted_rarities.none": "none"
+}

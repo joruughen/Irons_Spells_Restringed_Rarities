@@ -1,0 +1,9 @@
+{
+  "title": "IRR test: desbloquear Épico",
+  "description": "Quest usada por los GameTests.",
+  "hidden": true,
+  "objectives": [ { "type": "questlog:unobtainable" } ],
+  "rewards": [
+    { "type": "questlog:command", "command": "/spellrarity grant @s epic", "permission_level": 2, "auto_claim": true }
+  ]
+}

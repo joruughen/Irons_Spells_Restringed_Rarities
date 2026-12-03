@@ -1,0 +1,19 @@
+# Dependencias locales (no se versionan)
+libs/*.jar
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+Questlog/
+
+# Gradle / IDE
+.gradle/
+build/
+out/
+run/
+runs/
+.idea/
+*.iml
+.vscode/
+bin/
+.classpath
+.project
+.settings/
