@@ -91,6 +91,7 @@ tasks.named('jar', Jar).configure {
                 'Implementation-Vendor'   : mod_authors,
         ])
     }
+    from('LICENSE')
     // Los GameTests y su estructura vacía no se distribuyen en el jar final
     exclude 'com/jorughen/ironsrestrictedrarities/gametest/**'
     exclude 'data/irons_restricted_rarities/structures/**'

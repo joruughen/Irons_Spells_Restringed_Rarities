@@ -258,3 +258,7 @@ Para probar a mano con `./gradlew runServer`, antes tienes que aceptar el EULA d
 | `config/RarityConfig.java` | Config del servidor |
 | `command/SpellRarityCommand.java` | Comando `/spellrarity` |
 | `gametest/RarityGameTests.java` | Pruebas de integración (no se incluyen en el jar) |
+
+## Licencia
+
+[MIT](LICENSE).
